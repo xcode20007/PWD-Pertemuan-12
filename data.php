@@ -1,5 +1,5 @@
 <?php
-// data.php - Menampilkan daftar anggota perpustakaan
+// data.php - Menampilkan data anggota perpustakaan
 
 require_once "koneksi.php";
 
