@@ -1,4 +1,5 @@
 <?php
+// File koneksi ke database perpustakaan
 
 require_once "koneksi.php";
 
