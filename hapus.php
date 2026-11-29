@@ -1,4 +1,6 @@
 <?php
+// hapus.php - Memproses penghapusan data anggota perpustakaan
+
 require_once("koneksi.php");
 
 if (!isset($_POST["id"]) || empty($_POST["id"])) {
