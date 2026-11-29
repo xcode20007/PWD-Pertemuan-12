@@ -1,5 +1,5 @@
 <?php
-// form_anggota.php - Form pendaftaran anggota perpustakaan kampus
+// form_anggota.php - Formulir pendaftaran anggota perpustakaan
 $status = isset($_GET["status"]) ? $_GET["status"] : "";
 ?>
 <!DOCTYPE html>

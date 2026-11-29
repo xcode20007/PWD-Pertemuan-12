@@ -1,4 +1,5 @@
 <?php
+// proses_anggota.php - Memproses data anggota perpustakaan
 
 if ($_SERVER["REQUEST_METHOD"] !== "POST") {
     header("Location: form_anggota.php");
