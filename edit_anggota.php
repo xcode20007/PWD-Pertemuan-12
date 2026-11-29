@@ -1,4 +1,5 @@
 <?php
+// edit_anggota.php - Formulir untuk mengedit data anggota perpustakaan
 
 require_once "koneksi.php";
 /** @var mysqli $koneksi */

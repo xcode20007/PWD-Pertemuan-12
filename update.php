@@ -1,4 +1,5 @@
 <?php
+// update.php - Memproses pembaruan data anggota perpustakaan
 
 require_once("koneksi.php");
 
