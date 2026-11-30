@@ -1,5 +1,4 @@
 <?php
-// File koneksi ke database perpustakaan
 
 mysqli_report(MYSQLI_REPORT_OFF);
 

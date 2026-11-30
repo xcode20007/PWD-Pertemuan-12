@@ -1,9 +1,7 @@
 <?php
-// File koneksi ke database perpustakaan
 
 require_once "koneksi.php";
 
-/** @var mysqli $koneksi */
 $versi_server = mysqli_get_server_info($koneksi);
 mysqli_close($koneksi);
 ?>
