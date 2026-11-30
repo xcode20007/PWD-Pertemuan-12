@@ -11,8 +11,8 @@ if (!$hasil) {
     die("Query gagal: " . htmlspecialchars($pesan_error));
 }
 
-// Pesan notifikasi dari hapus.php
-$status = isset($_POST["status"]) ? $_POST["status"] : "";
+// Pesan notifikasi dari hapus.php dan update.php (dikirim lewat URL / GET)
+$status = isset($_GET["status"]) ? $_GET["status"] : "";
 
 ?>
 
@@ -29,6 +29,9 @@ $status = isset($_POST["status"]) ? $_POST["status"] : "";
         label { display: inline-block; width: 150px; margin-bottom: 10px; }
         input[type="text"], input[type="email"], select, textarea { width: 300px; padding: 5px; }
         button { margin-top: 10px; padding: 8px 16px; }
+        .sukses { background: #e8f5e9; border-left: 5px solid #2e7d32; padding: 10px; }
+        .gagal { background: #fdecea; border-left: 5px solid #c0392b; padding: 10px; }
+        form.inline { display: inline; }
     </style>
 </head>
 
@@ -37,6 +40,10 @@ $status = isset($_POST["status"]) ? $_POST["status"] : "";
 
     <?php if ($status === "hapus_sukses") { ?>
         <p class="sukses">Data anggota berhasil dihapus.</p>
+    <?php } elseif ($status === "update_sukses") { ?>
+        <p class="sukses">Data anggota berhasil diperbarui.</p>
+    <?php } elseif ($status === "update_gagal") { ?>
+        <p class="gagal">Data anggota gagal diperbarui.</p>
     <?php } elseif ($status === "hapus_gagal") { ?>
         <p class="gagal">Data anggota gagal dihapus atau tidak ditemukan.</p>
     <?php } ?>
@@ -84,4 +91,5 @@ $status = isset($_POST["status"]) ? $_POST["status"] : "";
     <p><a href="form_anggota.php">Isi Data Anggota</a></p>
 
 </body>
+
 </html>
