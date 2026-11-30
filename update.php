@@ -1,7 +1,5 @@
 <?php
-
 require_once("koneksi.php");
-
 if ($_SERVER["REQUEST_METHOD"] !== "POST" || empty($_POST["id"])) {
     header("Location: data.php");
     exit;
@@ -32,4 +30,3 @@ if ($ok) {
     header("Location: data.php?status=update_gagal");
     exit;
 }
-?>

@@ -34,7 +34,7 @@ $data = mysqli_fetch_assoc($result);
 <body>
     <h1>Edit Data Anggota</h1>
     <form action="update.php" method="POST">
-        <input type="hidden" name="id">
+        <input type="hidden" name="id" value="<?= (int) $data["id"] ?>">
         <label for="no_anggota">No Anggota:</label>
         <input type="text" name="no_anggota" id="no_anggota" value="<?= htmlspecialchars($data["no_anggota"]) ?>" required>
         <br>
