@@ -1,12 +1,9 @@
 <?php
-// data.php - Menampilkan data anggota perpustakaan
 
 require_once "koneksi.php";
 
-/** @var mysqli $koneksi */
 $sql   = "SELECT * FROM anggota ORDER BY id DESC";
 $hasil = mysqli_query($koneksi, $sql);
-
 
 if (!$hasil) {
     $pesan_error = mysqli_error($koneksi);
@@ -16,7 +13,9 @@ if (!$hasil) {
 
 // Pesan notifikasi dari hapus.php
 $status = isset($_POST["status"]) ? $_POST["status"] : "";
+
 ?>
+
 <!DOCTYPE html>
 <html lang="id">
 
@@ -85,5 +84,4 @@ $status = isset($_POST["status"]) ? $_POST["status"] : "";
     <p><a href="form_anggota.php">Isi Data Anggota</a></p>
 
 </body>
-
 </html>
