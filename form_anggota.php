@@ -1,7 +1,9 @@
 <?php
-// form_anggota.php - Formulir pendaftaran anggota perpustakaan
+
 $status = isset($_GET["status"]) ? $_GET["status"] : "";
+
 ?>
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -46,7 +48,7 @@ $status = isset($_GET["status"]) ? $_GET["status"] : "";
         </select>
 
         <label for="alamat">Alamat</label>
-        <textarea id="alamat" name="alamat" rows="4"></textarea>
+        <textarea id="alamat" name="alamat" rows="4"></textarea><br>
 
         <button type="submit">Simpan</button>
     </form>
