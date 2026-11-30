@@ -64,7 +64,6 @@ $pesan_db = "";
 if (empty($errors)) {
     require_once "koneksi.php";
 
-    /** @var mysqli $koneksi */
     $sql = "INSERT INTO anggota (no_anggota, nama_lengkap, email, no_hp, jenis_anggota, alamat) "
         . "VALUES (?, ?, ?, ?, ?, ?)";
     $stmt = mysqli_prepare($koneksi, $sql);
