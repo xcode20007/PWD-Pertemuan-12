@@ -5,7 +5,7 @@ require_once("koneksi.php");
 $sql = "UPDATE anggota SET nama = ?, email = ?, telepon = ?, alamat = ?, jenis = ? WHERE id = ?";
 $stmt = mysqli_prepare($koneksi, $sql);
 mysqli_stmt_bind_param(
-    $stmt, "sssssii", 
+    $stmt, "sssss", 
     $_POST["nama"], $_POST["email"], 
     $_POST["telepon"], $_POST["alamat"], 
     $_POST["jenis"], $_POST["id"]);
