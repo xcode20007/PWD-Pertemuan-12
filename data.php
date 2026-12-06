@@ -1,5 +1,6 @@
 <?php
 
+require_once "auth.php"; // New Menghubungkan ke auth.php
 require_once "koneksi.php";
 
 $sql   = "SELECT * FROM anggota ORDER BY id DESC";
@@ -47,6 +48,11 @@ $status = isset($_GET["status"]) ? $_GET["status"] : "";
     <?php } elseif ($status === "hapus_gagal") { ?>
         <p class="gagal">Data anggota gagal dihapus atau tidak ditemukan.</p>
     <?php } ?>
+
+    <!-- New Menambahkan Tombol Logout -->
+    <form action="logout.php" method="post" onsubmit="return confirm('Yakin ingin logout?');">
+        <button type="submit">Logout</button>
+    </form><br>
 
     <table border="1" class="tabel">
         <tr>
